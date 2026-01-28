@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>BunnyDieLand</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+
+<body>
+
+<div id="frame">
+
+    
+
+<div id="gameContainer">
+    <canvas id="game"></canvas>
+
+    <div id="hud">
+        <img src="assets/images/diebunny.jpeg" alt="">
+        <span id="score" >0</span>
+    </div>
+</div>
+
+
+    <div id="mobileControls">
+        <img src="assets/images/up.jpg" onclick="move('up')">
+        <div>
+            <img src="assets/images/left.jpg" onclick="move('left')">
+            <img src="assets/images/down.jpg" onclick="move('down')">
+            <img src="assets/images/right.jpg" onclick="move('right')">
+        </div>
+    </div>
+    <div id="mobileScore">0</div>
+
+
+</div>
+
+<div id="screamer">
+    <img src="assets/images/screamer.png">
+</div>
+
+<script src="game.js"></script>
+
+<script>
+if ('serviceWorker' in navigator) {
+ navigator.serviceWorker.register('service-worker.js');
+}
+</script>
+
+</body>
+</html>
